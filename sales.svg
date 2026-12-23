@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 155">
+<defs>
+<pattern id="grid" width="44" height="22" patternUnits="userSpaceOnUse"><path d="M0 0L44 22M0 22L44 0" stroke="#bfcef3" stroke-width=".5"/></pattern>
+<g id="bar"><path d="M0 0l23-11 23 11-23 11Z" fill="#f3f7ff"/></g>
+</defs>
+<path fill="#dee8ff" d="M0 0H320V155H0z"/><path fill="url(#grid)" d="M0 0H320V155H0z"/>
+<path d="M54 103l92 46 134-67-92-46Z" fill="#9ab5ff" opacity=".6"/>
+<g stroke="#224acc" stroke-linejoin="round">
+<path d="M61 83v18l23 11 23-11V83Z" fill="#92afff"/><path d="M84 94v18l23-11V83Z" fill="#345dea"/><use href="#bar" x="61" y="83"/>
+<path d="M112 61v55l23 11 23-11V61Z" fill="#92afff"/><path d="M135 72v55l23-11V61Z" fill="#345dea"/><use href="#bar" x="112" y="61"/>
+<path d="M163 72v29l23 11 23-11V72Z" fill="#92afff"/><path d="M186 83v29l23-11V72Z" fill="#345dea"/><use href="#bar" x="163" y="72"/>
+<path d="M214 26v60l23 11 23-11V26Z" fill="#92afff"/><path d="M237 37v60l23-11V26Z" fill="#345dea"/><use href="#bar" x="214" y="26"/>
+</g></svg>

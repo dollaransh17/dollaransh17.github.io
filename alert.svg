@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 155">
+<defs><pattern id="streets" patternTransform="rotate(24)" width="95" height="72" patternUnits="userSpaceOnUse"><path d="M0 0H95V72H0Z M42 0V72M0 38H95M68 0V38M0 20H42M20 38V72" stroke="white" fill="none" stroke-width="2"/></pattern></defs>
+<path fill="#ffeadb" d="M0 0H320V155H0z"/><path fill="url(#streets)" d="M0 0H320V155H0z"/>
+<path d="M-5 32Q70 45 89 96T250 115T330 90M217-5L146 160" stroke="white" fill="none" stroke-width="6"/>
+<g stroke="#e55423" fill="#ff7236" fill-opacity=".12"><circle cx="160" cy="82" r="66" stroke-dasharray="3 4"/><circle cx="160" cy="82" r="48"/><circle cx="160" cy="82" r="28"/></g>
+<g fill="#d94816" stroke="white" stroke-width="2"><circle cx="93" cy="53" r="5"/><circle cx="229" cy="116" r="5"/><circle cx="160" cy="86" r="7"/>
+<path d="M160 85Q139 63 139 51a21 21 0 1 1 42 0Q181 63 160 85Z"/></g><path d="M160 41V53m0 7v1" stroke="white" stroke-width="4" stroke-linecap="round"/></svg>
