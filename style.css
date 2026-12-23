@@ -65,7 +65,7 @@ aside .highlight{margin-top:18px;color:var(--blue);font-size:15px;font-weight:60
 .portrait{display:block;width:clamp(90px,9vw,120px);height:auto;border-radius:50%}
 @media(max-width:420px){.profile{gap:14px}.location{font-size:11px}}
 
-:root[data-theme="dark"]{
+:root:has(#theme:checked){
   color-scheme:dark;
   --blue:#8eb1ff;
   --line:#303d53;
@@ -73,18 +73,24 @@ aside .highlight{margin-top:18px;color:var(--blue);font-size:15px;font-weight:60
   color:#eff4ff;
   background:#101722;
 }
-[data-theme="dark"] .button{background:#305be0}
-[data-theme="dark"] .button:hover{background:#2349bd}
-[data-theme="dark"] .project img{filter:brightness(.84)}
-#theme{
-  width:40px;height:40px;padding:0;border-radius:50%;
-  color:inherit;background:transparent;border:1px solid var(--line);cursor:pointer;
+:root:has(#theme:checked) .button{background:#305be0}
+:root:has(#theme:checked) .button:hover{background:#2349bd}
+:root:has(#theme:checked) .project img{filter:brightness(.84)}
+.theme-control{
+  position:relative;display:flex;align-items:center;justify-content:center;gap:7px;
+  width:88px;height:40px;border-radius:22px;color:var(--blue);
+  border:1px solid currentColor;font-size:14px;font-weight:550;
 }
-#theme:hover,#theme:focus-visible{color:var(--blue);border-color:currentColor}
-#theme svg{display:block;margin:auto;width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;fill:none}
-#theme .sun,[data-theme="dark"] #theme .moon{display:none}
-[data-theme="dark"] #theme .sun{display:block}
+#theme{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.theme-control:focus-within{outline:2px solid currentColor;outline-offset:3px}
+.theme-control svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;fill:none}
+#theme:not(:checked) ~ :is(.sun,.light-label),
+#theme:checked ~ :is(.moon,.dark-label){display:none}
+@media(max-width:460px){
+  .theme-control{width:38px;height:38px}
+  .theme-control span{display:none}
+}
 @media(max-width:370px){
   nav{gap:8px}nav a{font-size:11px}
-  #theme{width:34px;height:34px}
+  .theme-control{width:34px;height:34px}
 }
