@@ -60,4 +60,7 @@ footer{gap:14px;justify-content:space-between}footer a:first-child{width:100%}
 }
 
 aside .highlight{margin-top:18px;color:var(--blue);font-size:15px;font-weight:600}
-@media(max-height:680px){aside{position:static}}
+@media(max-height:740px){aside{position:static}}
+.profile{display:flex;align-items:center;gap:20px}
+.portrait{display:block;width:clamp(90px,9vw,120px);height:auto;border-radius:50%}
+@media(max-width:420px){.profile{gap:14px}.location{font-size:11px}}
