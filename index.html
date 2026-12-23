@@ -5,13 +5,43 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anshul Vaibhav — Cloud, Data &amp; AI Engineering</title>
 <meta name="description" content="Anshul Vaibhav builds AWS data pipelines and AI tools for education. Explore his work at Serverless Creed, IIM Bangalore and IISc.">
-<link rel="stylesheet" href="style.css">
+<script>
+  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+  let choice;
+  try { choice = localStorage.getItem('theme'); } catch {}
+  function applyTheme() {
+    const theme = choice || (systemTheme.matches ? 'dark' : 'light');
+    document.documentElement.dataset.theme = theme;
+    const toggle = document.getElementById('theme');
+    if (toggle) {
+      toggle.title = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+      toggle.setAttribute('aria-label', toggle.title);
+    }
+  }
+  applyTheme();
+  systemTheme.addEventListener('change', applyTheme);
+</script>
+<link rel="stylesheet" href="style.css?v=themes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23214de4'/%3E%3Cpath fill='white' d='M5 24L14 7H20L11 24ZM18 24L22 16L27 24Z'/%3E%3C/svg%3E">
 </head>
 <body>
 <header>
 <a href="#top" aria-label="Anshul Vaibhav home"><svg width="46" height="34" viewBox="0 0 46 34" fill="currentColor" aria-hidden="true"><path d="M0 31 15 3h8L8 31Zm27-28h8L20 31h-8ZM24 31l8-15 8 15Z"/></svg></a>
-<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a></nav>
+<nav><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a>
+<button id="theme" type="button" hidden>
+<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button></nav>
+<script>
+  const themeButton = document.getElementById('theme');
+  applyTheme();
+  themeButton.hidden = false;
+  themeButton.addEventListener('click', () => {
+    choice = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme();
+    try { localStorage.setItem('theme', choice); } catch {}
+  });
+</script>
 </header>
 <main id="top">
 <aside>
